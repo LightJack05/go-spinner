@@ -57,6 +57,6 @@ err := spinner.Run("Working", func() error { return work(ctx) })
 ## Development
 
 ```sh
-nix develop path:. -c go test -race ./...
-nix develop path:. -c go run ./examples/demo        # add -ctx to try cancellation
+nix develop -c go test -race ./...
+nix develop -c go run ./examples/demo        # add -ctx to try cancellation
 ```
