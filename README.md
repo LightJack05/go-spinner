@@ -1,5 +1,8 @@
 # go-spinner
 
+> [!IMPORTANT]
+> AI generated.
+
 A docker-compose-style terminal spinner for Go CLIs. While your function runs,
 a braille spinner sits on the bottom line of the terminal. Everything written
 to stdout and stderr in the meantime, by `fmt`, `log` or child processes,
