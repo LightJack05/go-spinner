@@ -1,0 +1,138 @@
+{
+  "nodes": {
+    "generalLib": {
+      "inputs": {
+        "nixpkgs": "nixpkgs"
+      },
+      "locked": {
+        "dir": "lib/general",
+        "lastModified": 1794744085,
+        "narHash": "sha256-9feJKSoC7buok+tCsZZILbWgoUlC6YXm8rA9W6KoDkc=",
+        "ref": "refs/heads/main",
+        "rev": "c8942137f85aabb2d1ce9e966c02ef4fa10a592f",
+        "revCount": 20,
+        "type": "git",
+        "url": "https://github.com/LightJack05/nix-library"
+      },
+      "original": {
+        "dir": "lib/general",
+        "type": "git",
+        "url": "https://github.com/LightJack05/nix-library"
+      }
+    },
+    "goShell": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_2"
+      },
+      "locked": {
+        "dir": "shells/go",
+        "lastModified": 1794744085,
+        "narHash": "sha256-9feJKSoC7buok+tCsZZILbWgoUlC6YXm8rA9W6KoDkc=",
+        "ref": "refs/heads/main",
+        "rev": "c8942137f85aabb2d1ce9e966c02ef4fa10a592f",
+        "revCount": 20,
+        "type": "git",
+        "url": "https://github.com/LightJack05/nix-library"
+      },
+      "original": {
+        "dir": "shells/go",
+        "type": "git",
+        "url": "https://github.com/LightJack05/nix-library"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1795440876,
+        "narHash": "sha256-GW51Kwk3zVCD7/XRciUxdV0DIG+1RueWLbfdng2Y5Ss=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "332be32d7d0c4a8958a51915e145e99171b16107",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_2": {
+      "locked": {
+        "lastModified": 1795440876,
+        "narHash": "sha256-GW51Kwk3zVCD7/XRciUxdV0DIG+1RueWLbfdng2Y5Ss=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "332be32d7d0c4a8958a51915e145e99171b16107",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_3": {
+      "locked": {
+        "lastModified": 1795440876,
+        "narHash": "sha256-GW51Kwk3zVCD7/XRciUxdV0DIG+1RueWLbfdng2Y5Ss=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "332be32d7d0c4a8958a51915e145e99171b16107",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_4": {
+      "locked": {
+        "lastModified": 1795440876,
+        "narHash": "sha256-GW51Kwk3zVCD7/XRciUxdV0DIG+1RueWLbfdng2Y5Ss=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "332be32d7d0c4a8958a51915e145e99171b16107",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "podmanLib": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_4"
+      },
+      "locked": {
+        "dir": "lib/podman",
+        "lastModified": 1794744085,
+        "narHash": "sha256-9feJKSoC7buok+tCsZZILbWgoUlC6YXm8rA9W6KoDkc=",
+        "ref": "refs/heads/main",
+        "rev": "c8942137f85aabb2d1ce9e966c02ef4fa10a592f",
+        "revCount": 20,
+        "type": "git",
+        "url": "https://github.com/LightJack05/nix-library"
+      },
+      "original": {
+        "dir": "lib/podman",
+        "type": "git",
+        "url": "https://github.com/LightJack05/nix-library"
+      }
+    },
+    "root": {
+      "inputs": {
+        "generalLib": "generalLib",
+        "goShell": "goShell",
+        "nixpkgs": "nixpkgs_3",
+        "podmanLib": "podmanLib"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
